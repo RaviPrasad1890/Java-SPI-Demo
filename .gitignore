@@ -1,0 +1,10 @@
+# .gitignore
+/target/
+/.idea/
+*.iml
+*.class
+.DS_Store
+/out/
+.settings/
+.classpath
+.project
